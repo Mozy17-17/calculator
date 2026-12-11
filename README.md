@@ -12,7 +12,7 @@
 
 ## How to run it
 
-- a live demo link or a .exe file or anyhting to make it run without downloading files
+- (https://mozy17-17.github.io/calculator/)
 
 ## Screen shots
 
